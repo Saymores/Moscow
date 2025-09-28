@@ -1,0 +1,11 @@
+﻿fastapi
+uvicorn
+jinja2
+python-multipart
+pillow
+opencv-python
+pytesseract
+easyocr
+regex
+sqlalchemy
+aiosqlite
